@@ -3,7 +3,7 @@
 Project management is the process of turning an idea into a finished result. It helps a group agree on **what needs to be done, who will do it, when it must be completed, and how everyone will decide whether the result is good enough** through a reproducible, auditible assured process.
 
 
-```{example}
+```{note}
   You are a team of 3 people trying to organise a party. There are several tasks that needs to be accomplished: buying snacks, decorate, design cocktails, tidy up, etc.
 
 ``` 
@@ -16,7 +16,7 @@ Instead of trying to plan every detail at the beginning, an Agile team maintains
 
 Common Agile concepts include:
 
-- **Backlog:** The complete prioritised list of work.
+- **Backlog:** The prioritised list of work.
 - **Sprint:** A short, fixed working period, commonly one to three weeks.
 - **Daily stand-up:** A brief meeting about progress, planned work, and blockers.
 - **Sprint planning:** The team chooses what it can realistically complete next.
@@ -24,12 +24,12 @@ Common Agile concepts include:
 - **Retrospective:** The team discusses what worked, what did not, and what to improve.
 
 
-```{example}
-For the party example, the first sprint could involve creating and sending invitations. At the end of this sprint, the review would involve checking if anyone was missed, how the process worked, etc. Having sent the invitations ( and hopefully receiving replies) also allows to plan more accurately for the next sprint which could involve making decisions around food, drink and entertainment.
+```{note}
+For the party example, the first sprint could involve creating and sending invitations. At the end of this sprint, the review involves checking if anyone was missed, how the process worked, etc. Having sent the invitations ( and hopefully receiving replies) also allows to plan more accuratly for the next sprint which could involve making decisions around food, drink and entertainment.
 
 ``` 
 
- Agile allows to quinkly identify issues with workload, timings, budget and other considerations by being incremental and iterative focusing on collaboration and flexibility with each new sprint. 
+ Agile enables teams to identify issues with workload, timings, budget and other considerations by being incremental and iterative; focusing on collaboration and flexibility with each new sprint. 
 
 While there are several project management tools, Jira is the most used in software development.
 
@@ -57,7 +57,7 @@ Each task should include:
 
 Large tasks should be split into smaller tasks that can usually be completed within a few working days. 
 
-```{example}
+```{note}
 “Organise food” is too broad because it includes several decisions and actions and may take more than the number of weeks in a sprint so it could be divided into:
 
 1. Collect attendees dietary and allergy requirements.
@@ -69,7 +69,7 @@ Large tasks should be split into smaller tasks that can usually be completed wit
 
 ``` 
 
-The project manager should review the board regularly. A weekly review may be enough for a small project, while a busy delivery team might update it daily. Tasks should move across the board as their status changes. If a task is blocked, the reason and the person responsible for resolving it should be recorded.
+The project manager should review the board regularly. A weekly review may be enough for a small project, while more involved work might require the project manager to review the board daily. Tasks should move across the board as their status changes. If a task is blocked, the reason and the person responsible for resolving it should be recorded.
 
 ## 3. Definition of Done and Acceptance criteria
 
@@ -78,7 +78,7 @@ The **Definition of Done**, often shortened to **DoD**, is the team's shared che
 While the Definition of Done applies to every task, the **acceptance criteria** describes the specific conditions necessary for one specific task.
 
 
-```{example}
+```{note}
 
 In our party example “the food choices takes into account dietary requirements ” is an acceptance criterion for the "choosing food" task. 
 
@@ -107,7 +107,7 @@ Clear roles prevent duplicated work, missed decisions, and confusion about autho
 
 ## 5. Project Review Criteria ( Advanced )
 
-Project managers and stakeholders may need to continually  assess the success and effectiveness of a project. These criteria typically include:
+Project managers and stakeholders may need to continually assess the success and effectiveness of a project. These criteria typically include:
 
 - **Objectives and Scope**: Ensuring that the project's goals were clearly defined and achieved.
 - **Timeline and Milestones**: Evaluating adherence to schedules and the completion of critical milestones.
