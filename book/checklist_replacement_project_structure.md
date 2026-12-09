@@ -1,44 +1,44 @@
-# Project structure
+# Project structure guidance
 
-For Python and R projects, quality assurance (QA) should ask whether the structure helps someone understand, run, check and maintain the work. A familiar layout is useful, but the presence of files or tools is not evidence that they work. Apply these questions in proportion to the project’s complexity and risk.
+Start with the same minimum standards when setting up or reviewing a Python or R project: give the code and tests clear locations, document how to run the project, and make its dependencies reproducible. Use the advanced techniques where they solve a specific problem. A clear structure makes the route from inputs to outputs easier to follow and reduces reliance on individual knowledge.
 
-## Can someone find their way around?
+## Starting an installable package
 
-Are reusable code, tests, settings, documentation and outputs easy to distinguish? Do names explain their purpose? Is there a clear starting point and a visible route from inputs to results? Avoid unnecessary folders and duplicated logic.
+For an analytical Python package, use govcookiecutter-lite, a lightweight public-sector template, where it meets the project’s needs. For an installable R package, use `usethis::create_package()` to create the basic package structure. Script-based projects can start with the source, tests and documentation described in the minimum standards.
 
-## Can a new user understand the project?
+After generating the package, review its files against the minimum standards below. Keep the generated package layout, replace starter examples, add tests for the project’s own logic and document how to install and use the package.
 
-The README should pass the two-minute test: a new reader should be able to find answers to these questions within two minutes.
+See the [govcookiecutter-lite documentation](https://best-practice-and-impact.github.io/govcookiecutter-lite/) for setup instructions and the generated layout.
 
-- **What?** What does this project do?
-- **Why?** Why should I use it?
-- **How?** How do I install and run it?
-- **Example?** What is the smallest working example?
-- **Support?** Where do I get help?
+## Minimum standards
 
-## Does the structure suit the project?
+- **Source code** — choose a layout based on how people will use the project. For a Python package, put the code in a named package folder at the project root or inside `src/`. For a R package, put package code in `R/`.
+- **`tests/`** — automated checks that compare actual results with what you expect. Cover important calculations, data transformations and error handling. For an R package using testthat, place test files in `tests/testthat/`.
+- **Project metadata and dependencies** — record the language version and packages needed to run the project. For Python, use `pyproject.toml` to record the project name, supported Python versions, dependencies and tool settings. For an installable R package, declare package metadata and dependencies in `DESCRIPTION`.
+- **`config.yaml`** — a file for settings that may change. Keep settings such as input file locations in this single file at the top level of the project, rather than writing them into the code. Include only non-sensitive settings and never save passwords or access keys here.
+- **Project environment** — isolate each project’s packages. For Python, use the `venv` package and for R, use the `renv` package to set up a project-local package library.
+- **`.gitignore`** — a list of files and folders Git should leave out. Use it to exclude `.venv/`, temporary files, generated results, secrets and restricted data.
+- **`LICENSE`** — a file explaining how others may use the code. Check what you are allowed to share and include approved licence wording where applicable.
+- **`README.md`** — the starting guide for anyone using the project. It should pass the two-minute test: a new reader should be able to find answers to these five questions within two minutes.
+  - **What?** What does this project do?
+  - **Why?** Why should I use it?
+  - **How?** How do I install and run it?
+  - **Example?** What is the smallest working example?
+  - **Support?** Where do I get help?
 
-If the project is a package, does it follow Python or R packaging conventions? Can it be built, installed and checked using only the documented setup instructions?
+## Advanced techniques (Python only)
 
-## Can the work be recreated?
+- **pre-commit hooks** — automate formatting, linting and secret checks. Keep the shared hook configuration in `.pre-commit-config.yaml` and pin the hook versions. After installing pre-commit, each contributor runs `pre-commit install` in their local checkout. Run the same checks in continuous integration where available so they also run when local hooks do not.
+- **uv** — manage the project environment and dependencies together. Use uv if you want one tool to handle the manual environment setup and package installation steps. The project still uses an isolated environment.
+- **Containerisation with Docker** — Use Docker when system dependencies or deployment require a defined runtime. Use an approved, maintained base image, and rebuild regularly. Keep secrets and controlled data out of the image and supply them securely at runtime.
 
-Are language versions, required packages and setup steps recorded? Could someone recreate the required environment and run the project without undocumented files, installed packages or saved objects?
+## Further reading
 
-## Can important behaviour be checked?
-
-Is reusable logic separated from the code that launches the workflow? Can it be tested without running everything? Are important calculations, data transformations and failure cases checked automatically, using small, non-sensitive examples?
-
-## Are settings, data and sharing controlled?
-
-Are changeable settings kept separate from the code and easy to find, for example in a top-level `config.yaml`? Are passwords and access keys kept out of version control? Are restricted data, local environments and temporary files excluded from version control, and are licensing and sharing permissions clear?
-
-## Practical check
-
-Can someone unfamiliar with the project follow the README, run the smallest example and execute the tests?
-
-## Further guidance
-
-- [Python packaging](https://packaging.python.org/)
-- [R Packages](https://r-pkgs.org/)
-- [renv](https://rstudio.github.io/renv/)
-- [govcookiecutter-lite](https://github.com/best-practice-and-impact/govcookiecutter-lite)
+- [Python Packaging User Guide: writing `pyproject.toml`](https://packaging.python.org/en/latest/guides/writing-pyproject-toml/)
+- [Python Packaging User Guide: src layout versus flat layout](https://packaging.python.org/en/latest/discussions/src-layout-vs-flat-layout/)
+- [Python documentation: virtual environments](https://docs.python.org/3/library/venv.html)
+- [R Packages: package structure](https://r-pkgs.org/structure.html)
+- [renv: creating and restoring R project environments](https://rstudio.github.io/renv/articles/renv.html)
+- [pre-commit documentation](https://pre-commit.com/)
+- [uv: working on projects](https://docs.astral.sh/uv/guides/projects/)
+- [Docker: Python guide](https://docs.docker.com/guides/python/)
