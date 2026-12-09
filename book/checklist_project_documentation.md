@@ -4,13 +4,15 @@ Documentation for your project helps create a resource that will help future use
 While the project might make sense to you and easy to navigate and run, a person without your experience and knowledge might have a very different experience. 
 The documentation left behind is a way to share that knowledge and experience.
 
-Not every project is the same and as such you shouldn’t expect to have every single document recommended created for it. 
+Not every project is the same and while the README is needed in every repo,
+you might not need all the documents outlined below.
+
 As long as you can provide the necessary information for a person to set up, run, and update the coding project you have left them, 
 then it can be in as many or few documents you want.
 
 Below are some the standards to help guide your decision (both advanced and basic).
 
-More details are [here][book/project_documentation.md]
+For more details check the [project documentation][book/project_documentation.md] page.
 
 
 ## Minimum Standards
@@ -23,7 +25,7 @@ By ensuring these steps you are ensuring you are hitting the standard requiremen
   This could include details about design philosophy or even areas that be problematic to update.
 - Explaining the validation and verification steps you use. This helps reassure the user (and reader) what you are doing to keep the results accurate and reproducable.
 - Finally explaining who does/did what in the project makes it easier for questions to go to the right person.
-  This is also why you should include a succession plan.
+  This is also why you should include a succession plan, but this doesn't neccessarily be located in the repo.
 
 ## Advanced Techniques 
 
