@@ -10,7 +10,7 @@ To meet this expectation the project should include:
 - **Quality Assurance (QA) evidence**: Keep a QA log, assumptions log and decision log documenting checks performed, outcomes and outstanding limitations.
 - **Review before release**: Ensure planned QA activities are completed, significant issues are addressed and appropriate approval is recorded. 
 
-For the AQA is vital to take into account proportionality and increase the QA activities as the project becomes more complex and/or has more risk. The AQUA book identifies 4 roles `Commissioner`, `Analyst`, `Analytical assurer` and `Approver`. For a less complicated project, the roles do not necessarily mean four separate project team members. However for more complex projects responsibilities should be clearly defined and establish appropriate independence between developing and assuring the analysis.
+For the AQA is vital to take into account proportionality and increase the QA activities as the project becomes more complex and/or has more risk. The [AQUA book](https://www.gov.uk/guidance/the-aqua-book#roles), which is Government guidance about how to produce robust, fit for purpose analysis, identifies 4 roles `Commissioner`, `Analyst`, `Analytical assurer` and `Approver`. For a less complicated project, the roles do not necessarily mean four separate project team members. However for more complex projects responsibilities should be clearly defined and establish appropriate independence between developing and assuring the analysis.
 
 | AQuA Book role | Responsibility | Practical application in a RAP repository |
 |---|---|---|
