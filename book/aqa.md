@@ -1,3 +1,4 @@
+# Analytical Quality Assurance
 Analytical Quality Assurance (AQA) ensures that the analysis is correctly implemented, methodologically appropriate and fit for purpose. This should be planned ahead and incorporated throughout the analytical or development lifecycle, maintaining evidence for the QA activities.
 
 AQA aims to prevent creating incorrect or misleading analytical outputs even when the code or pipeline runs successfully. It starts during requirements and methodology design, continue through development and testing, and be reviewed before release. 
