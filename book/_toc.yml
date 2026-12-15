@@ -6,6 +6,9 @@ parts:
   - file: glossary
   - file: managers_guide
   - file: checklists
+    sections:
+    - file: logging
+    - file: aqa
 
 
 - caption: Guidance
