@@ -8,6 +8,7 @@ parts:
   - file: checklists
     sections:
     - file: logging
+    - file: aqa
 
 
 - caption: Guidance
